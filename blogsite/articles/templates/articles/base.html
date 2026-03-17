@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+<title>{% block title %}Django Article App{% endblock %}</title>
+<link rel="stylesheet" href="{% static 'articles/style.css' %}">
+</head>
+<body>
+<h1>Article App</h1>
+<hr>
+
+
+{% block content %}
+{% endblock %}
+</body>
+</html>

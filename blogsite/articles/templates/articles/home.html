@@ -1,0 +1,13 @@
+{% extends 'articles/base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h2>All Articles</h2>
+{% for article in articles %}
+ <div>
+ <h3>{{ article.title }}</h3>
+ <p>{{ article.body|slice:":100" }}...</p>
+ <a href="{% url 'article_detail' article.id %}">Read More</a>
+ </div>
+ <hr>
+{% endfor %}
+{% endblock %}
